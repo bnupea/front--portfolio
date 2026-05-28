@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium Frontend Craftsmanship & E-Commerce Engineering Showcase Portfolio. Visual excellence, high performance, and robust state management.">
+  <title>Creative Frontend & E-Commerce Portfolio | Craftsmanship & Performance</title>
+  
+  <!-- Modern Avant-Garde Headings & Ultra Clean Body Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+
+  <!-- Sticky Glassmorphism Header -->
+  <header class="main-header" id="header">
+    <div class="header-container">
+      <a href="#home" class="logo" id="logo-link">
+        <span class="logo-dot"></span> CRAFT.DEV
+      </a>
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#philosophy" class="nav-link">Philosophy</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+      </nav>
+      <div class="header-cta-wrapper">
+        <a href="#projects" class="btn btn-sm btn-outline">Explore Work</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Interactive Hero Section -->
+  <section class="hero-section" id="home">
+    <canvas id="hero-particles" class="hero-particles-canvas"></canvas>
+    <div class="hero-gradient-glow"></div>
+    <div class="container hero-content">
+      <div class="hero-badge fade-in-up">FRONTEND CRAFTSMANSHIP & E-COMMERCE</div>
+      <h1 class="hero-title fade-in-up" style="animation-delay: 0.1s;">
+        Crafting Digital Masterpieces: From Pixel-Perfect Interfaces to Premium E-Commerce
+      </h1>
+      <p class="hero-subtitle fade-in-up" style="animation-delay: 0.2s;">
+        Specializing in high-converting storefronts, immersive web storytelling, and bulletproof responsive architectures that wow visitors and maximize sales.
+      </p>
+      <div class="hero-ctas fade-in-up" style="animation-delay: 0.3s;">
+        <a href="#projects" class="btn btn-primary">View Masterpieces</a>
+        <a href="#skills" class="btn btn-secondary">Explore Technical Skills</a>
+      </div>
+    </div>
+    <a href="#philosophy" class="scroll-indicator" aria-label="Scroll to philosophy">
+      <span class="mouse-wheel"></span>
+    </a>
+  </section>
+
+  <!-- Philosophy Bento Grid Section -->
+  <section class="philosophy-section" id="philosophy">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tagline">My DNA</span>
+        <h2 class="section-title">Core Development Philosophy</h2>
+        <p class="section-subtitle">How I bridge the gap between jaw-dropping aesthetic experiences and industrial-grade high performance.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Bento Block 1: Craftsmanship -->
+        <div class="bento-card card-large scroll-reveal">
+          <div class="bento-icon">
+            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/>
+              <path d="M12 8V12L15 15"/>
+            </svg>
+          </div>
+          <h3 class="bento-title">Uncompromising Craftsmanship</h3>
+          <p class="bento-desc">Every line of code and pixel alignment is handled with obsession. I construct high-end micro-interactions, responsive fluid fonts, dynamic themes, and immersive scroll experiences that keep users deeply engaged.</p>
+          <div class="bento-pills">
+            <span>Vanilla HTML/CSS</span>
+            <span>Smooth Scroll</span>
+            <span>Micro-Animations</span>
+          </div>
+        </div>
+
+        <!-- Bento Block 2: Performance -->
+        <div class="bento-card scroll-reveal">
+          <div class="bento-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3 class="bento-title">Sub-Second Speed</h3>
+          <p class="bento-desc">Optimizing Core Web Vitals to extreme limits: LCP under 2.0s, sub-100ms TTFB via edge rendering, lazy assets, and strict asset compression.</p>
+          <div class="bento-pills">
+            <span>Web Vitals</span>
+            <span>Vite</span>
+            <span>Edge CDN</span>
+          </div>
+        </div>
+
+        <!-- Bento Block 3: E-Commerce Engineering -->
+        <div class="bento-card scroll-reveal">
+          <div class="bento-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+          </div>
+          <h3 class="bento-title">High-Converting E-Commerce</h3>
+          <p class="bento-desc">Developing reliable carts (Zustand + localSync), streamlined checkout flows, mobile thumb-zone layout priorities, and regional payment gateway integrations.</p>
+          <div class="bento-pills">
+            <span>Stripe & Kaspi Pay</span>
+            <span>Cart UX</span>
+            <span>Bento Editorial Grid</span>
+          </div>
+        </div>
+
+        <!-- Bento Block 4: Systems Integrity -->
+        <div class="bento-card card-large scroll-reveal">
+          <div class="bento-icon">
+            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+              <line x1="6" y1="6" x2="6.01" y2="6"/>
+              <line x1="6" y1="18" x2="6.01" y2="18"/>
+            </svg>
+          </div>
+          <h3 class="bento-title">Modern CSS Architecture</h3>
+          <p class="bento-desc">Harnessing advanced vanilla CSS paradigms: dynamic HSL relative color themes, responsive typography scales with custom math, fluid grids, CSS variables, and clean components.</p>
+          <div class="bento-pills">
+            <span>HSL Variables</span>
+            <span>Flex & Grid</span>
+            <span>Clamp Scale</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Project Showcase Section -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tagline">My Creations</span>
+        <h2 class="section-title">Featured Masterpieces</h2>
+        <p class="section-subtitle">A curated showcase of applications built with high fidelity, visual trust indicators, and smooth micro-interactions.</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-wrapper scroll-reveal">
+        <button class="filter-btn active" data-category="all">All Projects</button>
+        <button class="filter-btn" data-category="creative">Creative UI & Storytelling</button>
+        <button class="filter-btn" data-category="ecommerce">High-Conversion E-Commerce</button>
+      </div>
+
+      <!-- Project Showcase Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1: Noir Essence -->
+        <div class="project-card scroll-reveal" data-category="ecommerce" id="proj-noir-essence">
+          <div class="project-image-wrapper">
+            <img src="assets/hero_perfume.png" alt="Noir Essence Perfume Store Mockup" class="project-image" loading="lazy">
+            <div class="project-overlay-glow"></div>
+            <span class="project-badge">E-Commerce</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Noir Essence</h3>
+            <p class="project-tagline">High-converting Men's perfume store with custom state and premium dark aesthetic.</p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Vite</span>
+              <span>Zustand</span>
+              <span>Kaspi Pay API</span>
+            </div>
+            <div class="project-card-actions">
+              <button class="btn btn-outline project-modal-trigger" data-project="noir-essence">Explore Details</button>
+              <a href="projects/noir-essence/index.html" target="_blank" class="btn btn-primary project-live-link">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Althaïr Perfume Landing -->
+        <div class="project-card scroll-reveal" data-category="creative" id="proj-althair">
+          <div class="project-image-wrapper">
+            <img src="assets/althair_bottle.png" alt="Althaïr Perfume Landing Page Mockup" class="project-image" loading="lazy">
+            <div class="project-overlay-glow"></div>
+            <span class="project-badge">Creative UI</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Althaïr Perfume</h3>
+            <p class="project-tagline">Luxury brand scrollytelling with animated perfume notes and interactive price card.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>Vanilla CSS</span>
+              <span>ES6 JS</span>
+              <span>Micro-Animations</span>
+            </div>
+            <div class="project-card-actions">
+              <button class="btn btn-outline project-modal-trigger" data-project="althair">Explore Details</button>
+              <a href="projects/althair/index.html" target="_blank" class="btn btn-primary project-live-link">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Psychologist Portfolio -->
+        <div class="project-card scroll-reveal" data-category="creative" id="proj-psychologist">
+          <div class="project-image-wrapper">
+            <img src="assets/psychologist.png" alt="Psychologist Portfolio Mockup" class="project-image" loading="lazy">
+            <div class="project-overlay-glow"></div>
+            <span class="project-badge">Creative UI</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Psychologist Portfolio</h3>
+            <p class="project-tagline">A warm, calming trust-oriented profile page with custom scheduling & layout patterns.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>Vanilla CSS</span>
+              <span>Vanilla JS</span>
+              <span>Responsive Grid</span>
+            </div>
+            <div class="project-card-actions">
+              <button class="btn btn-outline project-modal-trigger" data-project="psychologist">Explore Details</button>
+              <a href="projects/psychologist/index.html" target="_blank" class="btn btn-primary project-live-link">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Apple E-Commerce Store -->
+        <div class="project-card scroll-reveal" data-category="ecommerce" id="proj-apple-store">
+          <div class="project-image-wrapper">
+            <img src="assets/apple_store_preview.png" alt="Apple E-Commerce Store Mockup" class="project-image" loading="lazy">
+            <div class="project-overlay-glow"></div>
+            <span class="project-badge">E-Commerce</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Apple E-Commerce</h3>
+            <p class="project-tagline">Scroll-driven, immersive Apple-style visual storytelling and product cart showcase.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS Grid</span>
+              <span>Vanilla JS</span>
+              <span>Scroll-Driven</span>
+            </div>
+            <div class="project-card-actions">
+              <button class="btn btn-outline project-modal-trigger" data-project="apple-store">Explore Details</button>
+              <a href="projects/apple-store/index.html" target="_blank" class="btn btn-primary project-live-link">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Go Course Landing -->
+        <div class="project-card scroll-reveal" data-category="creative" id="proj-go-course">
+          <div class="project-image-wrapper">
+            <img src="assets/go_course_preview.png" alt="Go Course Landing Mockup" class="project-image" loading="lazy">
+            <div class="project-overlay-glow"></div>
+            <span class="project-badge">Creative UI</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Go Course Landing</h3>
+            <p class="project-tagline">A highly optimized sales-oriented landing page designed for Go course enrollment.</p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Vite</span>
+              <span>Tailwind CSS</span>
+              <span>Bento Framework</span>
+            </div>
+            <div class="project-card-actions">
+              <button class="btn btn-outline project-modal-trigger" data-project="go-course">Explore Details</button>
+              <a href="projects/go-course/index.html" target="_blank" class="btn btn-primary project-live-link">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Skills Radar / Visualizer Section -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tagline">My Competence</span>
+        <h2 class="section-title">Technical Expertise</h2>
+        <p class="section-subtitle">An overview of my capabilities in creating rich interfaces, animations, and high-performance setups.</p>
+      </div>
+
+      <div class="skills-visualizer-container">
+        
+        <!-- Category 1: Frontend Frameworks & State -->
+        <div class="skills-card scroll-reveal">
+          <h3 class="skills-card-title">Frontend & State Management</h3>
+          <div class="skill-gauge-wrapper">
+            <div class="skill-gauge" data-percentage="92">
+              <svg viewBox="0 0 100 100" class="gauge-svg">
+                <circle cx="50" cy="50" r="40" class="gauge-bg"/>
+                <circle cx="50" cy="50" r="40" class="gauge-fill"/>
+              </svg>
+              <div class="gauge-text">92%</div>
+            </div>
+            <div class="skill-details">
+              <h4>React, Next.js & Zustand</h4>
+              <p>Constructing scalable applications with bulletproof, lightweight state sync across local contexts.</p>
+            </div>
+          </div>
+          <ul class="skills-list">
+            <li>React.js (Context API, Hooks)</li>
+            <li>Zustand State Engine</li>
+            <li>Vite, ESBuild & Bundling</li>
+            <li>TypeScript Type Safety</li>
+          </ul>
+        </div>
+
+        <!-- Category 2: Styling, Animation & Layout -->
+        <div class="skills-card scroll-reveal">
+          <h3 class="skills-card-title">Aesthetics & Core Styling</h3>
+          <div class="skill-gauge-wrapper">
+            <div class="skill-gauge" data-percentage="96">
+              <svg viewBox="0 0 100 100" class="gauge-svg">
+                <circle cx="50" cy="50" r="40" class="gauge-bg"/>
+                <circle cx="50" cy="50" r="40" class="gauge-fill"/>
+              </svg>
+              <div class="gauge-text">96%</div>
+            </div>
+            <div class="skill-details">
+              <h4>Modern CSS, HSL & Fluid Math</h4>
+              <p>Writing bulletproof layouts using relative units, dynamic variables, and custom transitions.</p>
+            </div>
+          </div>
+          <ul class="skills-list">
+            <li>CSS Grid & Flexbox Power</li>
+            <li>Fluid Clamp Typography</li>
+            <li>HSL Palette Theme Engine</li>
+            <li>Micro-Animations & Keyframes</li>
+          </ul>
+        </div>
+
+        <!-- Category 3: Conversions & Integrations -->
+        <div class="skills-card scroll-reveal">
+          <h3 class="skills-card-title">E-Commerce Integrations</h3>
+          <div class="skill-gauge-wrapper">
+            <div class="skill-gauge" data-percentage="88">
+              <svg viewBox="0 0 100 100" class="gauge-svg">
+                <circle cx="50" cy="50" r="40" class="gauge-bg"/>
+                <circle cx="50" cy="50" r="40" class="gauge-fill"/>
+              </svg>
+              <div class="gauge-text">88%</div>
+            </div>
+            <div class="skill-details">
+              <h4>Kaspi, Halyk & Checkout Systems</h4>
+              <p>Implementing seamless payment structures, conversion UX trust indicators, and rapid cart flows.</p>
+            </div>
+          </div>
+          <ul class="skills-list">
+            <li>Kaspi Pay API Flow Integration</li>
+            <li>Halyk Bank Payment Integration</li>
+            <li>Mobile Thumb-Zone Layouts</li>
+            <li>Visual Trust Badging UX</li>
+          </ul>
+        </div>
+
+        <!-- Category 4: Performance & Optimization -->
+        <div class="skills-card scroll-reveal">
+          <h3 class="skills-card-title">Core Web Vitals & SEO</h3>
+          <div class="skill-gauge-wrapper">
+            <div class="skill-gauge" data-percentage="94">
+              <svg viewBox="0 0 100 100" class="gauge-svg">
+                <circle cx="50" cy="50" r="40" class="gauge-bg"/>
+                <circle cx="50" cy="50" r="40" class="gauge-fill"/>
+              </svg>
+              <div class="gauge-text">94%</div>
+            </div>
+            <div class="skill-details">
+              <h4>LCP, CLS, INP Optimization</h4>
+              <p>Maximizing loading speeds to sub-second standards with lazy-loading and semantic assets.</p>
+            </div>
+          </div>
+          <ul class="skills-list">
+            <li>Semantic HTML5 Structures</li>
+            <li>Image Compression (WebP, AVIF)</li>
+            <li>Lighthouse Core Web Vitals Audit</li>
+            <li>Sub-100ms Edge TTFB Delivery</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Deep-Dive Modal Sidebar (App-Style Right Drawer) -->
+  <div class="drawer-overlay" id="project-drawer" aria-hidden="true">
+    <div class="drawer-body">
+      <button class="drawer-close" aria-label="Close Project Drawer">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <div class="drawer-scroll-container" id="drawer-content">
+        <!-- Project contents will load dynamically via app.js -->
+        <div class="drawer-loader">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sleek Dark Footer -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3 class="footer-logo"><span class="logo-dot"></span> CRAFT.DEV</h3>
+        <p>Premium Frontend Craftsmanship & E-Commerce Engineering.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#home">Home</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+      </div>
+      <div class="footer-trust">
+        <h4>Trust & Integrity</h4>
+        <div class="footer-badges">
+          <span class="p-badge">100% Core Web Vitals</span>
+          <span class="p-badge">Accessible UX</span>
+          <span class="p-badge">Responsive Design</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CRAFT.DEV. Engineered with passion and absolute semantic precision.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
